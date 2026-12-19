@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cadinho ERP</title>
+<meta name="claude:search" content="Site de apresentação do Cadinho ERP, sistema de gestão web para pequenas e médias fundições, com comercial e NF-e, produção, forno e corridas e financeiro. O visitante vê telas reais do sistema, o roteiro de novos módulos e pede uma demonstração por formulário. Visual grafite com destaques laranja de metal fundido. Landing page de software B2B industrial.">
+<link rel="icon" href="marca/icone.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#161B22);--fog:light-dark(#F3F4F6,#1d232c);--ink:light-dark(#232A33,#eef0f3);--mute:light-dark(#566170,#a9b2bd);--hot:#E8590C;--hotT:light-dark(#C2410C,#FF7A1A);--line:light-dark(#dde1e6,#2d3540);--night:#161B22}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.05;margin:0 0 .4em}
+h1{font-size:clamp(42px,6vw,66px)}h2{font-size:clamp(34px,4.2vw,52px)}h3{font-size:26px;font-weight:600}
+p{margin:0 0 1em;max-width:66ch}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.band{padding-block:clamp(44px,6vw,92px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.fog{background:var(--fog)}
+.lead{font-size:clamp(18px,1.7vw,21px);color:var(--mute)}
+.note{font-size:14px;color:var(--mute)}
+.tag{display:inline-block;font:600 14px Barlow,sans-serif;padding:2px 10px;border-radius:20px;background:#ffe14d;color:#232A33;vertical-align:middle;margin-inline-start:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:6px;text-decoration:none;border:2px solid currentColor;cursor:pointer;font:600 17px Barlow,sans-serif;background:none;color:inherit}
+.btn.p{background:var(--hot);border-color:var(--hot);color:#fff}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+/* logo */
+.logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:inherit}
+.logo svg{width:40px;height:40px;flex:none}
+.logo span{display:grid;font-family:"Barlow Condensed",sans-serif;line-height:1}
+.logo b{font-size:26px;font-weight:700;letter-spacing:.06em}
+.logo small{font-size:10.5px;font-weight:600;letter-spacing:.07em;color:var(--mute)}
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .in{display:flex;align-items:center;gap:22px;padding:10px max(5vw,16px);max-width:none}
+.links{display:flex;gap:20px;margin-inline-start:auto}
+.links a{text-decoration:none;font-weight:500;padding:10px 0}
+nav .btn{min-height:42px;flex:none}
+@media(max-width:900px){.links{display:none}nav .btn{margin-inline-start:auto}}
+@media(max-width:420px){nav .btn{padding:0 12px;font-size:15px}}
+/* hero */
+.hero{background:var(--night);color:#eef0f3;overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,4vw,64px);align-items:center}
+.hero .lead{color:#b9c2cc}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.hero .note{color:#97a1ac;margin-top:18px}
+.shots{position:relative;padding:0 24px 48px 0}
+.win{background:#2a313b;border-radius:10px;padding:26px 0 0;box-shadow:0 30px 60px rgba(0,0,0,.45);position:relative}
+.win::before{content:"";position:absolute;top:9px;left:12px;width:44px;height:9px;background:radial-gradient(circle,#E8590C 4px,transparent 4.5px) 0 0/15px 9px repeat-x}
+.win img{border-radius:0 0 10px 10px;aspect-ratio:1040/700;object-fit:cover;object-position:top;width:100%}
+.phone{position:absolute;right:0;bottom:0;width:26%;max-width:190px;border:7px solid #0b0e12;border-radius:26px;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.5);background:#0b0e12}
+.phone img{aspect-ratio:780/1300;object-fit:cover;object-position:top}
+.shots{isolation:isolate}
+@media(max-width:900px){.hero .in{grid-template-columns:minmax(0,1fr)}.phone{right:0}}
+/* antes/depois */
+.cmp{margin-top:28px;display:grid;gap:2px;background:var(--line);border:2px solid var(--line);border-radius:8px;overflow:hidden}
+.cmp div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2px}
+.cmp span{background:var(--bg);padding:14px 18px}
+.cmp .h span{font:600 20px "Barlow Condensed",sans-serif;background:var(--fog)}
+.cmp .h span:last-child{color:var(--hotT)}
+.cmp span:first-child{color:var(--mute)}
+@media(max-width:600px){.cmp span{padding:12px}}
+/* fluxo */
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:30px}
+.flow div{border-top:8px solid var(--ink);padding:14px 16px 0 0}
+.flow div:nth-child(even){border-color:var(--hot)}
+@media(max-width:900px){.flow{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:22px}}
+.flow b{display:block;font:700 26px "Barlow Condensed",sans-serif}
+.flow span{color:var(--mute);font-size:16px}
+@media(max-width:700px){.flow{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}}
+/* modulos */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 8px}
+.tabs button{font:600 17px Barlow,sans-serif;min-height:44px;padding:0 18px;border-radius:22px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tabs button:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.mod{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:start;padding-top:22px}
+.mod[hidden]{display:none}
+.mod.wide{grid-template-columns:minmax(0,1fr)}.mod.wide ul{columns:2 320px;column-gap:48px}.mod.wide li{break-inside:avoid}.mod.wide .pics{display:none}
+.mod ul{padding-inline-start:20px;margin:0}
+.mod li{margin:7px 0}
+.mod li b{font-weight:600}
+.pics{display:grid;gap:14px}
+.pics figure{margin:0;background:var(--fog);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.pics img{width:100%;aspect-ratio:1040/680;object-fit:cover;object-position:top}
+.pics figcaption{font-size:14px;color:var(--mute);padding:8px 12px}
+.pics.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:860px){.mod{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.pics.two{grid-template-columns:minmax(0,1fr)}}
+/* diferenciais */
+.dif{background:var(--hot);color:#1a0d05}
+.dif .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:30px 40px;margin-top:28px}
+.dif h3{font-size:28px;font-weight:700;margin-bottom:.25em}
+.dif p{margin:0}
+/* roteiro */
+.road{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:18px;margin-top:28px}
+.road article{border:2px dashed var(--line);border-radius:10px;padding:22px}
+.road .st{font-size:14px;font-weight:600;color:var(--hotT)}
+.road p{margin:6px 0 0;color:var(--mute);font-size:16px}
+/* implantacao */
+.impl{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,4vw,56px)}
+@media(max-width:860px){.impl{grid-template-columns:minmax(0,1fr)}}
+.steps{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:14px}
+.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start}
+.steps i{font:700 22px/44px "Barlow Condensed",sans-serif;font-style:normal;text-align:center;width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--bg)}
+.price{background:var(--bg);border:2px solid var(--hot);border-radius:10px;padding:26px}
+.price b{display:block;font:700 40px "Barlow Condensed",sans-serif;margin:4px 0}
+.tech{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px 32px;margin-top:20px;padding:0;list-style:none}
+.tech li{border-top:1px solid var(--line);padding-top:10px}
+/* demo */
+.demo{background:var(--night);color:#eef0f3}
+.demo .two{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px)}
+@media(max-width:860px){.demo .two{grid-template-columns:minmax(0,1fr)}}
+.demo .note{color:#a9b2bd}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:600px){form{grid-template-columns:minmax(0,1fr)}}
+label{display:grid;gap:4px;font-size:15px;font-weight:500}
+input,select,textarea{font:16px Barlow,sans-serif;padding:12px;border-radius:6px;border:1px solid #3a4350;background:#fff;color:#232A33;min-height:46px;width:100%}
+.full{grid-column:1/-1}
+#ok{display:none;background:#222a34;border-left:4px solid var(--hot);padding:16px;border-radius:6px;margin-top:16px}
+#ok.on{display:block}
+#ok pre{white-space:pre-wrap;font:14px/1.5 ui-monospace,monospace;background:#0e1217;padding:12px;border-radius:6px;margin:10px 0}
+/* faq */
+details{border-top:1px solid var(--line);padding:14px 0}
+summary{font-weight:600;font-size:19px;cursor:pointer;min-height:32px}
+details p{margin:10px 0 0;color:var(--mute)}
+footer .in{display:flex;flex-wrap:wrap;gap:24px 56px;justify-content:space-between}
+footer ul{list-style:none;padding:0;margin:0}footer li{margin:4px 0}
+footer h3{font-size:22px}
+</style>
+</head>
+<body>
+
+<nav><div class="in">
+  <a class="logo" href="#inicio" aria-label="Cadinho ERP, início">
+    <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M89.1 35.6 A38 38 0 1 0 89.1 84.4" fill="none" stroke="currentColor" stroke-width="17" stroke-linecap="round"/><path d="M62 38 C62 38 78 58 78 67 A16 16 0 0 1 46 67 C46 58 62 38 62 38 Z" fill="#E8590C"/></svg>
+    <span><b>CADINHO</b><small>ERP PARA FUNDIÇÕES</small></span></a>
+  <div class="links"><a href="#modulos">Módulos</a><a href="#diferenciais">Diferenciais</a><a href="#em-breve">Em breve</a><a href="#implantacao">Implantação</a><a href="#perguntas">Perguntas</a></div>
+  <a class="btn p" href="#demonstracao">Agendar demonstração</a>
+</div></nav>
+
+<header class="band hero" id="inicio"><div class="in">
+  <div>
+    <h1>O ERP feito para fundição.</h1>
+    <p class="lead">Do orçamento à nota fiscal, passando pelo forno e pelo chão de fábrica. Pedidos, programação por capacidade em kg, corridas, apontamento no tablet, NF-e e financeiro completo num só lugar, para a pequena e média fundição que hoje vive na planilha.</p>
+    <div class="cta"><a class="btn p" href="#demonstracao">Quero uma demonstração</a><a class="btn" href="#modulos">Ver as telas</a></div>
+    <p class="note">Sistema web: computador, tablet e celular, sem instalar nada.</p>
+  </div>
+  <div class="shots">
+    <div class="win"><img src="telas/producao-painel.webp" alt="Painel da produção do Cadinho ERP com saldo programado da semana, produzido em kg, refugo e apontamento por fase" width="1040" height="700"></div>
+    <div class="phone"><img src="telas/celular-painel.webp" alt="Painel financeiro do Cadinho ERP no celular" width="780" height="1300"></div>
+  </div>
+</div></header>
+
+<section class="band" id="problema"><div class="in">
+  <h2>Saia da planilha sem mudar o jeito da fundição trabalhar.</h2>
+  <p class="lead">O Cadinho ERP nasceu dentro de uma fundição que controlava tudo em planilhas e hoje roda nela no dia a dia, já emitindo NF-e. Cada tela resolve uma dor que esse controle manual criava.</p>
+  <div class="cmp" id="cmp"><div class="h"><span>Na planilha</span><span>Com o Cadinho</span></div></div>
+</div></section>
+
+<section class="band fog"><div class="in">
+  <h2>Do pedido ao caixa, sem digitar duas vezes.</h2>
+  <p>Cada etapa alimenta a próxima. Quem aprova o pedido já coloca a produção na fila, a nota sai do próprio pedido e a parcela cai no contas a receber.</p>
+  <div class="flow">
+    <div><b>Pedido aprovado</b><span>vira itens na carteira de produção</span></div>
+    <div><b>Programação</b><span>a semana de cada item pela capacidade em kg</span></div>
+    <div><b>Corridas e apontamento</b><span>carga, peças vazadas e cada fase no tablet</span></div>
+    <div><b>NF-e e expedição</b><span>nota emitida do pedido e etiqueta por volume</span></div>
+    <div><b>Contas a receber</b><span>parcelas e avisos de vencimento</span></div>
+  </div>
+</div></section>
+
+<section class="band" id="modulos"><div class="in">
+  <h2>Módulos</h2>
+  <p>Telas reais do sistema, com a empresa de demonstração Fundição Exemplo e dados fictícios.</p>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div id="panes"></div>
+</div></section>
+
+<section class="band dif" id="diferenciais"><div class="in">
+  <h2>Por que o Cadinho e não um ERP genérico.</h2>
+  <div class="grid" id="dif"></div>
+</div></section>
+
+<section class="band" id="em-breve"><div class="in">
+  <h2>Em breve</h2>
+  <p>O que vem a seguir no roteiro do sistema. Itens em desenvolvimento, ainda não disponíveis.</p>
+  <div class="road" id="road"></div>
+</div></section>
+
+<section class="band fog" id="implantacao"><div class="in impl">
+  <div>
+    <h2>Implantação a partir das suas planilhas.</h2>
+    <p>Você não começa do zero. A carteira de pedidos e os cadastros que a fundição já usa são importados, e cada fundição recebe o seu endereço próprio, com os dados separados das demais.</p>
+    <ol class="steps">
+      <li><i>1</i><div><b>Demonstração</b><br>Vemos juntos como a sua fundição trabalha hoje.</div></li>
+      <li><i>2</i><div><b>Importação</b><br>Clientes, fornecedores, peças e carteira vêm das planilhas.</div></li>
+      <li><i>3</i><div><b>Configuração</b><br>Fases do processo, lista de defeitos, capacidade em kg e acessos de cada usuário.</div></li>
+      <li><i>4</i><div><b>Uso no dia a dia</b><br>Encarregado apontando no tablet e escritório no computador, com a ajuda ilustrada em cada tela.</div></li>
+    </ol>
+  </div>
+  <div>
+    <div class="price">
+      <h3>Quanto custa</h3>
+      <b>Sob consulta</b>
+      <p>Assinatura mensal por fundição, de acordo com o porte e os módulos.</p>
+      <a class="btn p" href="#demonstracao">Pedir uma proposta</a>
+    </div>
+    <h3 style="margin-top:32px">Tecnologia e segurança</h3>
+    <ul class="tech">
+      <li>Aplicação web em Python e Django, com banco PostgreSQL</li>
+      <li>Acesso por HTTPS, senhas cifradas e bloqueio contra tentativas de senha</li>
+      <li>Proteção contra scripts de outros sites e sessão com expiração</li>
+      <li>Backup diário criptografado, guardado fora do servidor</li>
+      <li>NF-e por provedor homologado, com contingência e XMLs armazenados</li>
+      <li>Dados isolados por fundição</li>
+      <li>Atualizações por versão, com a página Novidades</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band demo" id="demonstracao"><div class="in two">
+  <div>
+    <h2>Veja o Cadinho ERP com as peças da sua fundição.</h2>
+    <p>Mostramos o caminho completo, do orçamento ao caixa, e como a sua carteira de hoje entraria no sistema.</p>
+    <p>Prefere falar direto? WhatsApp <a href="https://wa.me/5516994464398">+55 16 99446-4398</a> ou e-mail edvander@eas.tec.br.</p>
+  </div>
+  <div>
+    <form id="f" novalidate>
+      <label>Nome<input id="nome" name="nome" required autocomplete="name"></label>
+      <label>Fundição<input id="empresa" name="empresa" required autocomplete="organization"></label>
+      <label>WhatsApp ou telefone<input id="fone" name="fone" type="tel" autocomplete="tel"></label>
+      <label>E-mail<input id="email" name="email" type="email" required autocomplete="email"></label>
+      <label>Cidade e estado<input id="cidade" name="cidade" autocomplete="address-level2"></label>
+      <label>Hoje vocês controlam em<select id="hoje" name="hoje"><option>Planilhas</option><option>Papel e planilhas</option><option>Outro sistema</option></select></label>
+      <label class="full">O que mais dá trabalho hoje?<textarea id="msg" name="msg" rows="3"></textarea></label>
+      <div class="full"><button class="btn p" type="submit">Pedir demonstração</button></div>
+    </form>
+    <div id="ok" role="status" aria-live="polite"><strong>Quase lá.</strong> Envie a mensagem abaixo pelo WhatsApp ou copie para mandar por e-mail para edvander@eas.tec.br.<pre id="out"></pre><div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn p" id="wa" href="https://wa.me/5516994464398">Enviar pelo WhatsApp</a><button class="btn" id="cp" type="button">Copiar mensagem</button></div></div>
+  </div>
+</div></section>
+
+<section class="band" id="perguntas"><div class="in">
+  <h2>Perguntas frequentes</h2>
+  <div id="faq"></div>
+</div></section>
+
+<footer class="band fog" id="contato"><div class="in">
+  <div>
+    <a class="logo" href="#inicio"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M89.1 35.6 A38 38 0 1 0 89.1 84.4" fill="none" stroke="currentColor" stroke-width="17" stroke-linecap="round"/><path d="M62 38 C62 38 78 58 78 67 A16 16 0 0 1 46 67 C46 58 62 38 62 38 Z" fill="#E8590C"/></svg><span><b>CADINHO</b><small>ERP PARA FUNDIÇÕES</small></span></a>
+    <p class="note" style="margin-top:12px">Um produto da EAS Tecnologia, Batatais/SP.</p>
+  </div>
+  <div><h3>Contato</h3>
+    <ul><li>WhatsApp: <a href="https://wa.me/5516994464398">+55 16 99446-4398</a></li><li>E-mail: <a href="mailto:edvander@eas.tec.br">edvander@eas.tec.br</a></li></ul></div>
+  <div><h3>Navegar</h3><ul><li><a href="#modulos">Módulos</a></li><li><a href="#em-breve">Em breve</a></li><li><a href="#demonstracao">Demonstração</a></li></ul></div>
+</div></footer>
+
+<script>
+{
+const cmp=[
+ ['Pedido digitado em vários lugares','O pedido aprovado vira itens na carteira de produção automaticamente'],
+ ['Programação da semana feita no olho','Programação semanal pela capacidade em kg, com feriados e prazo de entrega'],
+ ['Produção e refugo no papel, depois passados para a planilha','Apontamento por fase no tablet, com defeito e foto da peça não conforme'],
+ ['Corridas no caderno, sem saber quanto ferro virou peça','Corridas numeradas com carga, peças vazadas e rendimento metálico calculado'],
+ ['Troca de refratário por memória','Contagem de corridas por refratário, com alerta antes do limite'],
+ ['Machos feitos sem saber o que falta','Estoque de machos prontos, baixado pela moldagem, e necessidade pela programação'],
+ ['Modelos de clientes sem controle de guarda','Cadastro de modelos com localização e termo de recebimento e devolução assinado'],
+ ['Nota fiscal digitada em outro sistema','NF-e emitida direto do pedido, com DANFE e XML guardados'],
+ ['Etiqueta de expedição escrita à mão','Etiqueta A4 com código de barras da chave da NF-e e QR de conferência'],
+ ['Cobrança de boletos atrasados por telefone','Avisos de vencimento por e-mail e WhatsApp com a mensagem pronta'],
+ ['Contas soltas e extrato conferido à mão','Financeiro completo com importação do extrato e fluxo de caixa'],
+ ['Notas de fornecedor digitadas','Importação da nota fiscal por XML ou PDF'],
+ ['Todo mundo vê tudo','Acesso por módulo para cada usuário, com PIN no tablet']];
+document.getElementById('cmp').insertAdjacentHTML('beforeend',cmp.map(r=>`<div><span>${r[0]}</span><span>${r[1]}</span></div>`).join(''));
+
+const mods=[
+ {id:'producao',t:'Produção',h:'A semana da fábrica numa tela.',li:[
+  '<b>Painel da produção:</b> saldo programado, produzido em kg, refugo e atrasados, o apontado em cada fase, corridas e kg fundidos e o refratário de cada forno',
+  '<b>Carteira de produção:</b> prazo, saldo em peças e em kg, produção parcial com o saldo voltando para a fila, e os machos de cada item',
+  '<b>Programação semanal por capacidade:</b> kg de peso líquido por semana, recalculados por dias úteis e feriados, com a semana sugerida pelo prazo e filtros por cliente e pedido',
+  '<b>Produção sem pedido</b> para estoque ou pedido recorrente, e <b>estoque de peças prontas</b> livre ou reservado por cliente',
+  '<b>Pesos das peças:</b> quais já têm peso líquido, bruto e molde completos',
+  'Refugo por defeito, por peça e por fase; fases e defeitos configuráveis por fundição'],
+  img:[['producao-programacao','Programação semanal pela capacidade em kg'],['producao-carteira','Carteira de produção']]},
+ {id:'tablet',t:'Tablet da fábrica',h:'O encarregado aponta na hora, com o nome dele.',li:[
+  '<b>Tela cheia, sem menu:</b> o encarregado toca no nome e digita o PIN',
+  '<b>Um botão grande por fase:</b> modelação, macharia, preparação da areia, moldagem, vazamento, desmoldagem, rebarbação, inspeção final e expedição',
+  'Em cada apontamento: produzido e não conforme, defeito, foto e observação',
+  'A inspeção final baixa o saldo do item',
+  'Ficha da peça para consulta no próprio tablet',
+  'Bloqueio do PIN após 5 erros'],
+  img:[['tablet-3-fases','Tablet da fábrica: um botão grande por fase'],['tablet-1-quem-esta-lancando','Quem está lançando: nome e PIN'],['producao-apontar-item','Apontamento com não conforme e defeito']]},
+ {id:'forno',t:'Forno e corridas',h:'Do forno à peça, com rastreabilidade.',li:[
+  '<b>Corridas</b> com número automático, kg, liga, operador e as peças vazadas em cada uma',
+  '<b>Fornos e refratário:</b> contagem de corridas por refratário, alertas em 90% e no limite e registro da troca',
+  '<b>Materiais e receitas:</b> carga prevista pelos kg, corrigida com o que entrou no forno, com custo da carga e custo por kg',
+  '<b>Rendimento metálico</b> por corrida, por peça e por liga: metal, moldes, peças, retorno e perda de fusão',
+  '<b>Estoque de retorno</b> estimado pelos canais e peças refugadas, com pesagem para acertar',
+  '<b>Ligas</b> cadastradas pela própria fundição'],
+  img:[['fornos-e-refratario','Fornos e refratário, com as últimas corridas'],['tablet-4-corrida','Lançar corrida no tablet: carga e peças vazadas']]},
+ {id:'macharia',t:'Macharia e modelos',h:'Machos na medida e modelos do cliente protegidos.',li:[
+  '<b>Macharia:</b> lista de machos por peça, estoque de machos prontos (a macharia aponta, a moldagem baixa sozinha) e necessidade pela programação',
+  '<b>Modelos:</b> dono, peças, material, cavidades, localização na estante, valor declarado e fotos',
+  '<b>Termo em PDF</b> de recebimento e devolução de modelos, para assinar à mão ou pelo gov.br, com o número da NF, inclusive em lote',
+  'Avisos de termos pendentes, para proteger a fundição na guarda de modelos de alto valor'],
+  img:[]},
+ {id:'comercial',t:'Comercial e NF-e',h:'Do orçamento à nota fiscal e à etiqueta.',li:[
+  'Orçamento em PDF com logo, textos padrão, validade e frete, enviado por e-mail ou WhatsApp',
+  'Preço por peça calculado pelo peso líquido e pela base em R$/kg',
+  'Fluxo do pedido: orçamento, aprovado, em produção, faturado e entregue, com o filtro <b>Prontos para faturar</b>',
+  '<b>NF-e emitida pelo pedido:</b> conferência do cadastro, prévia com NCM, CFOP e crédito do Simples, DANFE e XML guardados',
+  'Nota de teste em homologação para conferir antes, e certificado A1 trocado pela própria empresa com aviso de vencimento',
+  '<b>Expedição:</b> conferência dos itens e etiqueta A4 por volume com código de barras da chave da NF-e e QR de conferência'],
+  img:[['pedido-faturado','Pedido faturado com NF-e, parcelas e expedição'],['etiqueta-expedicao','Etiqueta de expedição com a chave da NF-e'],['pedido-orcamento','Orçamento com PDF']]},
+ {id:'financeiro',t:'Financeiro',h:'O caixa da fundição em dia.',li:[
+  '<b>Contas a pagar e a receber</b> com parcelas, baixa em lote, estorno e previsão de pagamento ajustável',
+  '<b>Avisos de vencimento</b> para clientes, com a mensagem pronta por e-mail ou WhatsApp',
+  '<b>Extrato bancário:</b> importação e conferência com as contas',
+  '<b>Fluxo de caixa</b> pela previsão e saldos das contas bancárias',
+  '<b>Notas de entrada</b> importadas por XML ou PDF, gerando a conta a pagar',
+  'Classificação em lote das contas sem categoria, com categoria sugerida',
+  '<b>Desconto de boletos</b> com financiadores, prorrogação, repasses e painel de risco',
+  'Plano de contas com grupos e categorias'],
+  img:[['fluxo','Fluxo de caixa'],['painel','Painel financeiro'],['notas-importar','Importação de notas fiscais']]},
+ {id:'cadastros',t:'Cadastros',h:'A ficha técnica completa da peça.',li:[
+  'Clientes e fornecedores, com os dados preenchidos pelo CNPJ',
+  '<b>Peças:</b> cliente, liga, tipo de produto e processo, modelo e localização',
+  'Pesos líquido, bruto e da árvore, peças por caixa e camadas',
+  'Molde: pesos da tampa e do fundo, tempos de moldagem, areia por kg de metal e luva térmica',
+  'Machos com fotos, desenho da peça em PDF ou imagem e dados para a NF-e',
+  'Refugo e resultados por ano calculados dos apontamentos'],
+  img:[['peca-ficha','Cadastro da peça']]},
+ {id:'acessos',t:'Segurança e ajuda',h:'Cada um vê o que precisa, e os dados ficam guardados.',li:[
+  '<b>Acesso por módulo:</b> sem acesso, consulta ou edição em Comercial, Produção, Financeiro e Cadastros, com modelos prontos',
+  'O supervisor da produção edita peças e machos sem ver preços, clientes ou financeiro',
+  'Tablet com PIN, bloqueio de login após senhas erradas e sessão encerrada por inatividade',
+  '<b>Backup diário automático</b>, criptografado e guardado fora do servidor',
+  '<b>Ajuda ilustrada</b> com 21 guias, perguntas frequentes e a página Novidades',
+  'Painéis de BI com os dados de cada fundição'],
+  img:[['usuario-acessos','Acesso por módulo']]}];
+const tabs=document.getElementById('tabs'),panes=document.getElementById('panes');
+tabs.innerHTML=mods.map((m,i)=>`<button role="tab" id="tab-${m.id}" aria-controls="p-${m.id}" aria-selected="${i==0}" tabindex="${i==0?0:-1}">${m.t}</button>`).join('');
+panes.innerHTML=mods.map((m,i)=>`<div class="mod ${m.img.length?'':'wide'}" role="tabpanel" id="p-${m.id}" aria-labelledby="tab-${m.id}" ${i?'hidden':''}><div><h3>${m.h}</h3><ul>${m.li.map(l=>`<li>${l}</li>`).join('')}</ul></div><div class="pics ${m.img.length>1?'two':''}">${m.img.map((g,j)=>`<figure style="${m.img.length==3&&j==0?'grid-column:1/-1':''}"><img src="telas/${g[0]}.webp" alt="${g[1]}" loading="lazy"><figcaption>${g[1]}</figcaption></figure>`).join('')}</div></div>`).join('');
+const sel=i=>{[...tabs.children].forEach((b,j)=>{b.setAttribute('aria-selected',i==j);b.tabIndex=i==j?0:-1});[...panes.children].forEach((p,j)=>p.hidden=i!=j)};
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)sel([...tabs.children].indexOf(b))});
+tabs.addEventListener('keydown',e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(!k)return;const n=tabs.children.length,c=[...tabs.children].findIndex(b=>b.getAttribute('aria-selected')=='true'),i=(c+k+n)%n;sel(i);tabs.children[i].focus()});
+
+const dif=[
+ ['Feito para fundição','Fala peso líquido e bruto, árvore, machos, corrida, refratário, rendimento metálico, retorno e refugo. Não é um ERP genérico adaptado.'],
+ ['Chão de fábrica no tablet','O encarregado aponta com botões grandes e PIN, sem passar papel para o escritório.'],
+ ['Capacidade em kg','A fábrica vê se a semana cabe antes de prometer o prazo ao cliente.'],
+ ['Do forno à peça','Cada corrida guarda a carga, as peças vazadas e o rendimento metálico.'],
+ ['Do pedido ao caixa','A aprovação gera a produção, a NF-e sai do pedido e o faturamento alimenta o contas a receber.'],
+ ['Modelos com termo assinado','Protege a fundição de prejuízos com modelos de clientes extraviados.'],
+ ['Começa das suas planilhas','Carteira e cadastros importados do que a fundição já usa.'],
+ ['Qualquer tela','Computador, tablet ou celular, sem instalação, com atalho no celular.'],
+ ['Ajuda em cada tela','Guias ilustrados e novidades publicadas a cada versão.']];
+document.getElementById('dif').innerHTML=dif.map(d=>`<div><h3>${d[0]}</h3><p>${d[1]}</p></div>`).join('');
+
+const road=[
+ ['Qualidade da corrida','Leituras do espectrômetro por corrida até liberar o forno, normas e especificações de cada cliente, ensaios de tração, dureza e metalografia, certificado de análises e laudo, e calibração dos equipamentos.'],
+ ['Estoque e compras','Almoxarifado com estoque mínimo e alerta, ordem de compra ao fornecedor e conferência da nota com a ordem.'],
+ ['Areia e resina','Controle da areia e do consumo de resina e catalisador por moldagem.'],
+ ['Custo real','Custo por corrida, por kg e por peça, com carga, retorno, machos e refugo.']];
+document.getElementById('road').innerHTML=road.map(r=>`<article><span class="st">No roteiro</span><h3>${r[0]}</h3><p>${r[1]}</p></article>`).join('');
+
+const faq=[
+ ['Para que tipo de fundição é o Cadinho?','Para fundições de pequeno e médio porte, como as de ferro fundido cinzento e nodular com peças sob encomenda para a indústria e o agro, que hoje controlam pedidos, produção e financeiro em planilhas.'],
+ ['O sistema emite nota fiscal?','Sim. A NF-e sai direto do pedido, com DANFE e XML guardados, nota de teste em homologação para conferir antes e etiqueta de expedição com a chave da nota.'],
+ ['Como fica o certificado digital?','A própria fundição troca o certificado A1 numa tela. O sistema confere senha, CNPJ e validade e avisa antes de vencer. O arquivo e a senha não ficam guardados.'],
+ ['Precisa instalar alguma coisa?','Não. É um sistema web que funciona no computador, no tablet do chão de fábrica e no celular, e pode virar um atalho na tela do celular.'],
+ ['O encarregado precisa de login e senha no tablet?','Não. No tablet da fábrica ele toca no próprio nome e digita um PIN, e o apontamento fica registrado no nome dele.'],
+ ['Dá para aproveitar minhas planilhas?','Sim. A carteira de produção e os cadastros são importados das planilhas que a fundição já usa.'],
+ ['As fases do processo são fixas?','Não. As fases, a lista de defeitos e as ligas são configuradas por cada fundição.'],
+ ['Meus dados ficam seguros e separados?','Cada fundição tem o seu endereço próprio e os seus dados isolados, com backup diário criptografado guardado fora do servidor.']];
+document.getElementById('faq').innerHTML=faq.map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
+
+const f=document.getElementById('f'),ok=document.getElementById('ok'),out=document.getElementById('out');
+f.addEventListener('submit',e=>{
+ e.preventDefault();
+ const v=id=>document.getElementById(id).value.trim();
+ const bad=['nome','empresa','email'].find(id=>!v(id));
+ if(bad){document.getElementById(bad).focus();return}
+ out.textContent=`Olá! Quero agendar uma demonstração do Cadinho ERP.\nNome: ${v('nome')}\nFundição: ${v('empresa')}\nCidade: ${v('cidade')||'-'}\nE-mail: ${v('email')}\nTelefone: ${v('fone')||'-'}\nControle hoje: ${v('hoje')}\nO que dá mais trabalho: ${v('msg')||'-'}`;
+ document.getElementById('wa').href='https://wa.me/5516994464398?text='+encodeURIComponent(out.textContent);
+ ok.classList.add('on');ok.scrollIntoView({block:'nearest'});
+});
+document.getElementById('cp').addEventListener('click',async e=>{
+ try{await navigator.clipboard.writeText(out.textContent);e.target.textContent='Copiado'}catch(_){e.target.textContent='Selecione o texto e copie'}
+});
+}
+</script>
+</body>
+</html>
