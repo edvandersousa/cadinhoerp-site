@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cadinho ERP</title>
-<meta name="claude:search" content="Site de apresentação do Cadinho ERP, sistema de gestão web para pequenas e médias fundições, com comercial e NF-e, produção, forno e corridas, qualidade da corrida e financeiro. O visitante vê telas reais do sistema, o roteiro de novos módulos e pede uma demonstração por formulário. Visual grafite com destaques laranja de metal fundido. Landing page de software B2B industrial.">
+<meta name="claude:search" content="Site de apresentação do Cadinho ERP, sistema de gestão web para pequenas e médias fundições, com comercial e NF-e, produção, forno e corridas, qualidade da corrida, laudos e certificados e financeiro. O visitante vê telas reais do sistema, o roteiro de novos módulos e pede uma demonstração por formulário. Visual grafite com destaques laranja de metal fundido. Landing page de software B2B industrial.">
 <link rel="icon" href="marca/icone.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -146,7 +146,7 @@ footer h3{font-size:22px}
 <header class="band hero" id="inicio"><div class="in">
   <div>
     <h1>O ERP feito para fundição.</h1>
-    <p class="lead">Do orçamento à nota fiscal, passando pelo forno e pelo chão de fábrica. Pedidos, programação por capacidade em kg, corridas com qualidade, apontamento no tablet, NF-e e financeiro completo num só lugar, para a pequena e média fundição que hoje vive na planilha.</p>
+    <p class="lead">Do orçamento à nota fiscal, passando pelo forno e pelo chão de fábrica. Pedidos, programação por capacidade em kg, corridas com qualidade e certificado, apontamento no tablet, NF-e e financeiro completo num só lugar, para a pequena e média fundição que hoje vive na planilha.</p>
     <div class="cta"><a class="btn p" href="#demonstracao">Quero uma demonstração</a><a class="btn" href="#modulos">Ver as telas</a></div>
     <p class="note">Sistema web: computador, tablet e celular, sem instalar nada.</p>
   </div>
@@ -217,7 +217,7 @@ footer h3{font-size:22px}
       <li>Proteção contra scripts de outros sites e sessão com expiração</li>
       <li>Backup diário criptografado, guardado fora do servidor</li>
       <li>NF-e por provedor homologado, com contingência e XMLs armazenados</li>
-      <li>Arquivos anexados, como desenhos e folhas do espectrômetro, conferidos pelo conteúdo e visíveis só para a própria fundição</li>
+      <li>Arquivos anexados, como desenhos, folhas do espectrômetro, micrografias e certificados de calibração, conferidos pelo conteúdo e visíveis só para a própria fundição</li>
       <li>Dados isolados por fundição</li>
       <li>Atualizações por versão, com a página Novidades</li>
     </ul>
@@ -269,6 +269,8 @@ const cmp=[
  ['Corridas no caderno, sem saber quanto ferro virou peça','Corridas numeradas com carga, peças vazadas e rendimento metálico calculado'],
  ['Leitura do espectrômetro impressa, escaneada e guardada em pasta','Leitura digitada na corrida, comparada na hora com a norma, com a folha anexada'],
  ['Norma e especificação do cliente conferidas de memória','Norma no item da produção e conferência automática da especificação de cada cliente'],
+ ['Certificado de análises montado à mão no Word, copiando os resultados','Certificado e laudo em PDF gerados da corrida, com a referência da norma, e bloqueados se algo estiver fora'],
+ ['Calibração dos equipamentos vencendo sem ninguém perceber','Validade da calibração com aviso 30 dias antes e bloqueio do equipamento vencido'],
  ['Troca de refratário por memória','Contagem de corridas por refratário, com alerta antes do limite'],
  ['Machos feitos sem saber o que falta','Estoque de machos prontos, baixado pela moldagem, e necessidade pela programação'],
  ['Modelos de clientes sem controle de guarda','Cadastro de modelos com localização e termo de recebimento e devolução assinado'],
@@ -315,6 +317,15 @@ const mods=[
   'Leitura dentro da norma <b>libera o forno</b>, com quem liberou e qual leitura aprovou; as peças vazadas só entram depois da liberação',
   'Conferência automática da leitura final com a especificação de cada cliente da semana, e <b>ajuste no panelão</b> registrado para aquele cliente'],
   img:[['qualidade-tablet-em-correcao','Leitura no tablet: silício fora da norma, corrida em correção'],['qualidade-corrida-liberada','Corrida liberada, com correção e ajuste no panelão'],['qualidade-especificacao-cliente','Especificação de cliente sobre a norma base']]},
+ {id:'laudos',t:'Laudos e certificados',h:'Do espectrômetro ao certificado do cliente, sem redigir nada.',li:[
+  '<b>Ensaios</b> registrados na corrida: tração (resistência, escoamento e alongamentos, em MPa), dureza Brinell e metalografia (nodularidade, ferrita, perlita, aumento e foto da micrografia), na fundição ou em laboratório externo, com o relatório anexado',
+  'Cada resultado comparado com a norma e com a especificação do cliente',
+  '<b>Certificado de análises</b> e <b>laudo metalográfico</b> em PDF, numerados, com a corrida como lote, norma e revisão, especificação do cliente, tratamento térmico, nota fiscal e a composição da leitura final do forno',
+  'O certificado só sai com tudo dentro da especificação: resultado fora aparece em vermelho e impede a emissão',
+  'O documento fica guardado como foi entregue ao cliente, aparece no pedido e pode ser cancelado com o motivo',
+  '<b>Calibração dos equipamentos</b> (espectrômetro, máquina de tração, durômetro, microscópio) com aviso 30 dias antes; equipamento vencido não aceita ensaio',
+  '<b>Corpos de prova</b> guardados por corrida, com prazo de descarte'],
+  img:[['certificado-analises','Certificado de análises gerado da corrida'],['laudo-metalografico','Laudo metalográfico'],['equipamentos-calibracao','Equipamentos e calibração']]},
  {id:'macharia',t:'Macharia e modelos',h:'Machos na medida e modelos do cliente protegidos.',li:[
   '<b>Macharia:</b> lista de machos por peça, estoque de machos prontos (a macharia aponta, a moldagem baixa sozinha) e necessidade pela programação',
   '<b>Modelos:</b> dono, peças, material, cavidades, localização na estante, valor declarado e fotos',
@@ -367,7 +378,7 @@ const dif=[
  ['Chão de fábrica no tablet','O encarregado aponta com botões grandes e PIN, sem passar papel para o escritório.'],
  ['Capacidade em kg','A fábrica vê se a semana cabe antes de prometer o prazo ao cliente.'],
  ['Do forno à peça','Cada corrida guarda a carga, as leituras do espectrômetro, as correções, as peças vazadas e o rendimento metálico.'],
- ['Qualidade sem papel','O forno só é liberado com a leitura dentro da norma, e a especificação de cada cliente é conferida automaticamente.'],
+ ['Qualidade sem papel, do forno ao certificado','O forno só é liberado com a leitura dentro da norma, a especificação de cada cliente é conferida sozinha e o certificado sai pronto do sistema, só quando tudo está dentro.'],
  ['Do pedido ao caixa','A aprovação gera a produção, a NF-e sai do pedido e o faturamento alimenta o contas a receber.'],
  ['Modelos com termo assinado','Protege a fundição de prejuízos com modelos de clientes extraviados.'],
  ['Começa das suas planilhas','Carteira e cadastros importados do que a fundição já usa.'],
@@ -376,7 +387,6 @@ const dif=[
 document.getElementById('dif').innerHTML=dif.map(d=>`<div><h3>${d[0]}</h3><p>${d[1]}</p></div>`).join('');
 
 const road=[
- ['Laudos e certificados','Ensaios de tração, dureza e metalografia, na fundição ou em laboratório externo, certificado de análises e laudo metalográfico no modelo da fundição, com a faixa da norma ou da especificação do cliente ao lado de cada resultado, e calibração dos equipamentos e corpos de prova.'],
  ['Estoque e compras','Almoxarifado com estoque mínimo e alerta, ordem de compra ao fornecedor e conferência da nota com a ordem.'],
  ['Areia e resina','Controle da areia e do consumo de resina e catalisador por moldagem.'],
  ['Custo real','Custo por corrida, por kg e por peça, com carga, correções, retorno, machos e refugo.']];
@@ -385,6 +395,7 @@ document.getElementById('road').innerHTML=road.map(r=>`<article><span class="st"
 const faq=[
  ['Para que tipo de fundição é o Cadinho?','Para fundições de pequeno e médio porte, como as de ferro fundido cinzento e nodular com peças sob encomenda para a indústria e o agro, que hoje controlam pedidos, produção, qualidade e financeiro em planilhas.'],
  ['Como funciona o controle de qualidade da corrida?','A leitura do espectrômetro é digitada na corrida e comparada na hora com a norma da liga. Fora da faixa, a correção no forno é registrada e uma nova leitura é feita. Só a leitura aprovada libera o forno, e a especificação de cada cliente é conferida automaticamente.'],
+ ['O sistema emite certificado de análises e laudo?','Sim. Os ensaios de tração, dureza e metalografia são registrados na corrida, e o certificado de análises e o laudo metalográfico saem em PDF, com a referência da norma e da especificação do cliente. Se algum resultado estiver fora, o certificado não é emitido.'],
  ['O sistema emite nota fiscal?','Sim. A NF-e sai direto do pedido, com DANFE e XML guardados, nota de teste em homologação para conferir antes e etiqueta de expedição com a chave da nota.'],
  ['Como fica o certificado digital?','A própria fundição troca o certificado A1 numa tela. O sistema confere senha, CNPJ e validade e avisa antes de vencer. O arquivo e a senha não ficam guardados.'],
  ['Precisa instalar alguma coisa?','Não. É um sistema web que funciona no computador, no tablet do chão de fábrica e no celular, e pode virar um atalho na tela do celular.'],
