@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cadinhoerp.com.br/sitemap.xml
