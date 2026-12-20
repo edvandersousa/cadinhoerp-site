@@ -6,8 +6,7 @@
 <title>Cadinho ERP</title>
 <meta name="claude:search" content="Site de apresentação do Cadinho ERP, sistema de gestão web para pequenas e médias fundições, com comercial e NF-e, produção, forno e corridas, qualidade da corrida, laudos e certificados e financeiro. O visitante vê telas reais do sistema, o roteiro de novos módulos e pede uma demonstração por formulário. Visual grafite com destaques laranja de metal fundido. Landing page de software B2B industrial.">
 <link rel="icon" href="marca/icone.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="fonts/fonts.css" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#161B22);--fog:light-dark(#F3F4F6,#1d232c);--ink:light-dark(#232A33,#eef0f3);--mute:light-dark(#566170,#a9b2bd);--hot:#E8590C;--hotT:light-dark(#C2410C,#FF7A1A);--line:light-dark(#dde1e6,#2d3540);--night:#161B22}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -239,6 +238,7 @@ footer h3{font-size:22px}
       <label>Cidade e estado<input id="cidade" name="cidade" autocomplete="address-level2"></label>
       <label>Hoje vocês controlam em<select id="hoje" name="hoje"><option>Planilhas</option><option>Papel e planilhas</option><option>Outro sistema</option></select></label>
       <label class="full">O que mais dá trabalho hoje?<textarea id="msg" name="msg" rows="3"></textarea></label>
+      <p class="full note" style="margin:0">Os dados ficam só no seu navegador até você mesmo enviar a mensagem pelo WhatsApp ou por e-mail. Usamos esses dados só para responder ao seu pedido. Veja a <a href="privacidade.html">Política de Privacidade</a>.</p>
       <div class="full"><button class="btn p" type="submit">Pedir demonstração</button></div>
     </form>
     <div id="ok" role="status" aria-live="polite"><strong>Quase lá.</strong> Envie a mensagem abaixo pelo WhatsApp ou copie para mandar por e-mail para edvander@eas.tec.br.<pre id="out"></pre><div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn p" id="wa" href="https://wa.me/5516994464398">Enviar pelo WhatsApp</a><button class="btn" id="cp" type="button">Copiar mensagem</button></div></div>
@@ -253,11 +253,11 @@ footer h3{font-size:22px}
 <footer class="band fog" id="contato"><div class="in">
   <div>
     <a class="logo" href="#inicio"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M89.1 35.6 A38 38 0 1 0 89.1 84.4" fill="none" stroke="currentColor" stroke-width="17" stroke-linecap="round"/><path d="M62 38 C62 38 78 58 78 67 A16 16 0 0 1 46 67 C46 58 62 38 62 38 Z" fill="#E8590C"/></svg><span><b>CADINHO</b><small>ERP PARA FUNDIÇÕES</small></span></a>
-    <p class="note" style="margin-top:12px">Um produto da EAS Tecnologia, Batatais/SP.</p>
+    <p class="note" style="margin-top:12px">Um produto da EAS Tecnologia, Batatais/SP.<br>EAS Serviços Administrativos Sociedade Unipessoal Ltda · CNPJ 41.566.890/0001-80</p>
   </div>
   <div><h3>Contato</h3>
     <ul><li>WhatsApp: <a href="https://wa.me/5516994464398">+55 16 99446-4398</a></li><li>E-mail: <a href="mailto:edvander@eas.tec.br">edvander@eas.tec.br</a></li><li>Instagram: <a href="https://instagram.com/cadinhoerp">@cadinhoerp</a></li></ul></div>
-  <div><h3>Navegar</h3><ul><li><a href="#modulos">Módulos</a></li><li><a href="#em-breve">Em breve</a></li><li><a href="#demonstracao">Demonstração</a></li></ul></div>
+  <div><h3>Navegar</h3><ul><li><a href="#modulos">Módulos</a></li><li><a href="#em-breve">Em breve</a></li><li><a href="#demonstracao">Demonstração</a></li><li><a href="privacidade.html">Política de Privacidade</a></li></ul></div>
 </div></footer>
 
 <script>
