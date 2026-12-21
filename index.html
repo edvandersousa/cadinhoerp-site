@@ -56,6 +56,12 @@ nav .btn{min-height:42px;flex:none}
 .phone img{aspect-ratio:780/1300;object-fit:cover;object-position:top}
 .shots{isolation:isolate}
 @media(max-width:900px){.hero .in{grid-template-columns:minmax(0,1fr)}.phone{right:0}}
+/* ganho */
+.gain{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px;margin-top:28px}
+.gain article{background:var(--bg);border:1px solid var(--line);border-top:6px solid var(--hot);border-radius:10px;padding:20px 22px}
+.gain h3{font-size:24px;margin-bottom:.3em}
+.gain p{margin:0;color:var(--mute);font-size:16px}
+.gain .was{display:block;font-size:14px;font-weight:600;color:var(--hotT);margin-bottom:6px}
 /* antes/depois */
 .cmp{margin-top:28px;display:grid;gap:2px;background:var(--line);border:2px solid var(--line);border-radius:8px;overflow:hidden}
 .cmp div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2px}
@@ -138,14 +144,14 @@ footer h3{font-size:22px}
   <a class="logo" href="#inicio" aria-label="Cadinho ERP, início">
     <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M89.1 35.6 A38 38 0 1 0 89.1 84.4" fill="none" stroke="currentColor" stroke-width="17" stroke-linecap="round"/><path d="M62 38 C62 38 78 58 78 67 A16 16 0 0 1 46 67 C46 58 62 38 62 38 Z" fill="#E8590C"/></svg>
     <span><b>CADINHO</b><small>ERP PARA FUNDIÇÕES</small></span></a>
-  <div class="links"><a href="#modulos">Módulos</a><a href="#diferenciais">Diferenciais</a><a href="#em-breve">Em breve</a><a href="#implantacao">Implantação</a><a href="#perguntas">Perguntas</a></div>
+  <div class="links"><a href="#ganho">Por que vale</a><a href="#modulos">Módulos</a><a href="#diferenciais">Diferenciais</a><a href="#em-breve">Em breve</a><a href="#implantacao">Implantação</a><a href="#perguntas">Perguntas</a></div>
   <a class="btn p" href="#demonstracao">Agendar demonstração</a>
 </div></nav>
 
 <header class="band hero" id="inicio"><div class="in">
   <div>
-    <h1>O ERP feito para fundição.</h1>
-    <p class="lead">Do orçamento à nota fiscal, passando pelo forno e pelo chão de fábrica. Pedidos, programação por capacidade em kg, corridas com qualidade e certificado, apontamento no tablet, NF-e e financeiro completo num só lugar, para a pequena e média fundição que hoje vive na planilha.</p>
+    <h1>Menos tempo lançando. Mais lucro na fundição.</h1>
+    <p class="lead">O ERP da pequena e média fundição faz sozinho os lançamentos que hoje tomam o dia da sua equipe. Quem cuida dos controles ganha tempo para analisar custo, margem e caixa. O Cadinho deixa de ser mais um custo e vira ganho no resultado.</p>
     <div class="cta"><a class="btn p" href="#demonstracao">Quero uma demonstração</a><a class="btn" href="#modulos">Ver as telas</a></div>
     <p class="note">Sistema web: computador, tablet e celular, sem instalar nada.</p>
   </div>
@@ -154,6 +160,18 @@ footer h3{font-size:22px}
     <div class="phone"><img src="telas/celular-painel.webp" alt="Painel financeiro do Cadinho ERP no celular" width="780" height="1300"></div>
   </div>
 </div></header>
+
+<section class="band fog" id="ganho"><div class="in">
+  <h2>O Cadinho se paga com o tempo que devolve à equipe.</h2>
+  <p class="lead">Na fundição pequena, muitas vezes uma só pessoa cuida do financeiro, da nota, da cobrança e ainda ajuda na produção. Ela passa o dia lançando e conferindo, e não sobra tempo para olhar o que dá lucro. Com o Cadinho, o que já foi feito em uma etapa entra sozinho na próxima. A mesma pessoa continua na empresa, só que agora analisando em vez de digitar.</p>
+  <div class="gain">
+    <article><span class="was">Antes: digitar tudo de novo</span><h3>Financeiro sem redigitação</h3><p>A parcela do pedido cai sozinha no contas a receber. A nota do fornecedor entra pelo XML ou PDF, e o extrato do banco é importado. Os avisos de vencimento saem com a mensagem pronta.</p></article>
+    <article><span class="was">Antes: nota feita em outro sistema</span><h3>Nota fiscal saindo do pedido</h3><p>A NF-e é emitida do próprio pedido, com DANFE e XML guardados, e a etiqueta de expedição sai junto, sem copiar dados.</p></article>
+    <article><span class="was">Antes: papel passado para a planilha</span><h3>Produção apontada na hora</h3><p>O operador lança cada fase no tablet, e o refugo aparece no painel na hora. A programação da semana sai calculada pela capacidade em kg.</p></article>
+    <article><span class="was">Antes: certificado montado no Word</span><h3>Certificado gerado da corrida</h3><p>O certificado e o laudo saem em PDF a partir da corrida, já comparados com a norma. Ninguém precisa copiar resultado por resultado.</p></article>
+  </div>
+  <div class="cta" style="margin-top:24px"><a class="btn p" href="#demonstracao">Quero ver isso na minha fundição</a></div>
+</div></section>
 
 <section class="band" id="problema"><div class="in">
   <h2>Saia da planilha sem mudar o jeito da fundição trabalhar.</h2>
