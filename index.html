@@ -18,7 +18,7 @@
 <meta property="og:image:alt" content="Cadinho ERP, sistema de gestão para pequenas e médias fundições">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://cadinhoerp.com.br/#site", "url": "https://cadinhoerp.com.br/", "name": "Cadinho ERP", "inLanguage": "pt-BR", "publisher": {"@id": "https://cadinhoerp.com.br/#empresa"}}, {"@type": "Organization", "@id": "https://cadinhoerp.com.br/#empresa", "name": "EAS Tecnologia", "legalName": "EAS Serviços Administrativos Sociedade Unipessoal Ltda", "url": "https://cadinhoerp.com.br/sobre.html", "email": "faleconosco@cadinhoerp.com.br", "telephone": "+55 16 99446-4398", "address": {"@type": "PostalAddress", "addressLocality": "Batatais", "addressRegion": "SP", "addressCountry": "BR"}, "brand": {"@type": "Brand", "name": "Cadinho ERP", "logo": "https://cadinhoerp.com.br/marca/icone.svg"}, "sameAs": ["https://instagram.com/cadinhoerp"]}]}</script>
-<meta name="claude:search" content="Site de apresentação do Cadinho ERP, sistema de gestão web para pequenas e médias fundições, com comercial e NF-e, produção, forno e corridas, qualidade da corrida, laudos e certificados, financeiro e NF-e pronta para a Reforma Tributária (CBS e IBS). A contratação é do sistema completo ou por módulo, inclusive só o Financeiro. O visitante vê telas reais do sistema, o roteiro de novos módulos e pede uma demonstração por formulário. Visual grafite com destaques laranja de metal fundido. Landing page de software B2B industrial.">
+<meta name="claude:search" content="Site de apresentação do Cadinho ERP, sistema de gestão web para pequenas e médias fundições, com comercial e NF-e, produção, forno e corridas, qualidade da corrida, laudos e certificados, estoque, financeiro e NF-e pronta para a Reforma Tributária (CBS e IBS). A contratação é do sistema completo ou por módulo, inclusive só o Financeiro. O visitante vê telas reais do sistema, o roteiro de novos módulos e pede uma demonstração por formulário. Visual grafite com destaques laranja de metal fundido. Landing page de software B2B industrial.">
 <link rel="icon" href="marca/icone.svg" type="image/svg+xml">
 <link href="fonts/fonts.css" rel="stylesheet">
 <style>
@@ -208,6 +208,7 @@ footer h3{font-size:22px}
 <div><span>Calibração dos equipamentos vencendo sem ninguém perceber</span><span>Validade da calibração com aviso 30 dias antes e bloqueio do equipamento vencido</span></div>
 <div><span>Troca de refratário por memória</span><span>Contagem de corridas por refratário, com alerta antes do limite</span></div>
 <div><span>Machos feitos sem saber o que falta</span><span>Estoque de machos prontos, baixado pela moldagem, e necessidade pela programação</span></div>
+<div><span>Almoxarifado de cabeça, sem saber o saldo nem para onde foi o material</span><span>Saldo por item, requisição com centro de custo e contagem física com calendário</span></div>
 <div><span>Modelos de clientes sem controle de guarda</span><span>Cadastro de modelos com localização e termo de recebimento e devolução assinado</span></div>
 <div><span>Nota fiscal digitada em outro sistema</span><span>NF-e emitida direto do pedido, com DANFE e XML guardados</span></div>
 <div><span>Dúvida sobre como emitir a nota com a Reforma Tributária em 2027</span><span>CBS e IBS calculados em cada nota pelas regras da empresa, e apuração do mês pronta para conferir</span></div>
@@ -241,6 +242,7 @@ footer h3{font-size:22px}
 <button role="tab" id="tab-qualidade" aria-controls="p-qualidade" aria-selected="false" tabindex="-1">Qualidade da corrida</button>
 <button role="tab" id="tab-laudos" aria-controls="p-laudos" aria-selected="false" tabindex="-1">Laudos e certificados</button>
 <button role="tab" id="tab-macharia" aria-controls="p-macharia" aria-selected="false" tabindex="-1">Macharia e modelos</button>
+<button role="tab" id="tab-estoque" aria-controls="p-estoque" aria-selected="false" tabindex="-1">Estoque</button>
 <button role="tab" id="tab-comercial" aria-controls="p-comercial" aria-selected="false" tabindex="-1">Comercial e NF-e</button>
 <button role="tab" id="tab-financeiro" aria-controls="p-financeiro" aria-selected="false" tabindex="-1">Financeiro</button>
 <button role="tab" id="tab-cadastros" aria-controls="p-cadastros" aria-selected="false" tabindex="-1">Cadastros</button>
@@ -296,12 +298,23 @@ footer h3{font-size:22px}
 <li><b>Modelos:</b> dono, peças, material, cavidades, localização na estante, valor declarado e fotos</li>
 <li><b>Termo em PDF</b> de recebimento e devolução de modelos, para assinar à mão ou pelo gov.br, com o número da NF, inclusive em lote</li>
 <li>Avisos de termos pendentes, para proteger a fundição na guarda de modelos de alto valor</li>
-</ul></div><div class="pics "></div></div><div class="mod " role="tabpanel" id="p-comercial" aria-labelledby="tab-comercial" hidden><div><h3>Do orçamento à nota fiscal e à etiqueta.</h3><ul><li>Orçamento em PDF com logo, textos padrão, validade e frete, enviado por e-mail ou WhatsApp</li>
+</ul></div><div class="pics "></div></div><div class="mod " role="tabpanel" id="p-estoque" aria-labelledby="tab-estoque" hidden><div><h3>O almoxarifado com saldo certo e cada saída explicada.</h3><ul><li><b>Itens e saldos:</b> cadastro com família e item preferencial, classe ABC, embalagem, prazo de entrega do fornecedor, estoque de segurança e estoque mínimo, com ligação aos materiais do forno; o saldo abaixo do mínimo aparece em destaque</li>
+<li><b>Entrada manual</b> de material e <b>requisição com centro de custo</b>, para saber quem retirou e onde cada item foi usado</li>
+<li><b>Contagem do dia:</b> o sistema mostra o que contar pela classe do item (A a cada 7 dias, B a cada 14 e C a cada 30, com prazos ajustáveis)</li>
+<li><b>Ajuste só com autorização:</b> diferença de contagem e ajuste manual ficam pendentes até um autorizador aprovar, e quem pede não aprova o próprio pedido</li>
+<li><b>Começo simples:</b> a primeira contagem já abre o saldo de cada item</li>
+<li>Requisição acima do saldo é gravada com aviso, para não parar a fábrica</li>
+</ul></div><div class="pics two"><figure><img src="telas/estoque-itens.webp" width="1040" height="680" alt="Itens e saldos do estoque, com classe, saldo, estoque mínimo e centro de custo" loading="lazy"><figcaption>Itens e saldos, com destaque abaixo do mínimo</figcaption></figure>
+<figure><img src="telas/estoque-contagem.webp" width="1040" height="680" alt="Contagem do dia, com o saldo no sistema e a quantidade contada de cada item" loading="lazy"><figcaption>Contagem do dia</figcaption></figure>
+<figure><img src="telas/estoque-requisicao.webp" width="1040" height="680" alt="Requisição de material com quantidade, centro de custo e quem retirou" loading="lazy"><figcaption>Requisição com centro de custo</figcaption></figure>
+<figure><img src="telas/estoque-ajustes.webp" width="1040" height="680" alt="Ajustes de estoque aguardando autorização, com saldo atual e saldo final" loading="lazy"><figcaption>Ajustes aguardando autorização</figcaption></figure>
+</div></div><div class="mod " role="tabpanel" id="p-comercial" aria-labelledby="tab-comercial" hidden><div><h3>Do orçamento à nota fiscal e à etiqueta.</h3><ul><li>Orçamento em PDF com logo, textos padrão, validade e frete, enviado por e-mail ou WhatsApp</li>
 <li>Preço por peça calculado pelo peso líquido e pela base em R$/kg</li>
 <li>Fluxo do pedido: orçamento, aprovado, em produção, faturado e entregue, com o filtro <b>Prontos para faturar</b></li>
 <li><b>Pedido de peças já produzidas:</b> escolha o cliente, marque as peças feitas sem pedido e o pedido já sai aprovado, pronto para faturar</li>
 <li><b>NF-e emitida pelo pedido:</b> conferência do cadastro, prévia com NCM, CFOP e crédito do Simples, DANFE e XML guardados</li>
 <li><b>Pronta para a Reforma Tributária:</b> CBS e IBS calculados item a item, com o total da nota já no orçamento e no pedido</li>
+<li><b>Cancelamento da NF-e</b> pelo próprio sistema em até 24 horas: o pedido volta para faturar e a expedição é desfeita</li>
 <li>Nota de teste em homologação para conferir antes, e certificado A1 trocado pela própria empresa com aviso de vencimento</li>
 <li><b>Expedição:</b> conferência dos itens e etiqueta A4 por volume com código de barras da chave da NF-e e QR de conferência</li>
 </ul></div><div class="pics two"><figure style="grid-column:1/-1"><img src="telas/pedido-faturado.webp" alt="Pedido faturado com NF-e, parcelas e expedição" loading="lazy"><figcaption>Pedido faturado com NF-e, parcelas e expedição</figcaption></figure>
@@ -327,7 +340,7 @@ footer h3{font-size:22px}
 <li><b>Trava contra peça duplicada:</b> o cadastro compara código e nome e avisa que a peça já existe antes de salvar</li>
 <li>Refugo e resultados por ano calculados dos apontamentos</li>
 </ul></div><div class="pics "><figure style=""><img src="telas/peca-ficha.webp" alt="Cadastro da peça" loading="lazy"><figcaption>Cadastro da peça</figcaption></figure>
-</div></div><div class="mod " role="tabpanel" id="p-acessos" aria-labelledby="tab-acessos" hidden><div><h3>Cada um vê o que precisa, e os dados ficam guardados.</h3><ul><li><b>Acesso por módulo:</b> sem acesso, consulta ou edição em Comercial, Produção, Financeiro e Cadastros, com modelos prontos</li>
+</div></div><div class="mod " role="tabpanel" id="p-acessos" aria-labelledby="tab-acessos" hidden><div><h3>Cada um vê o que precisa, e os dados ficam guardados.</h3><ul><li><b>Acesso por módulo:</b> sem acesso, consulta ou edição em Comercial, Produção, Estoque, Financeiro e Cadastros, com modelos prontos</li>
 <li>O supervisor da produção edita peças e machos sem ver preços, clientes ou financeiro</li>
 <li>Tablet com PIN, bloqueio de login após senhas erradas e sessão encerrada por inatividade</li>
 <li><b>Backup diário automático</b>, criptografado e guardado fora do servidor</li>
@@ -343,6 +356,7 @@ footer h3{font-size:22px}
   <div class="gain">
     <article><h3>Comercial</h3><p>Orçamentos, pedidos, NF-e com CBS e IBS, apuração do mês e expedição com etiqueta.</p></article>
     <article><h3>Produção</h3><p>Carteira, programação em kg, tablet da fábrica, forno e corridas, qualidade, laudos, macharia e modelos.</p></article>
+    <article><h3>Estoque</h3><p>Itens e saldos do almoxarifado, entradas, requisições por centro de custo, contagem física e ajustes com autorização.</p></article>
     <article><h3>Financeiro</h3><p>Contas a pagar e a receber, avisos de vencimento, extrato, fluxo de caixa, desconto de boletos e notas de entrada.</p></article>
   </div>
   <div class="ref">
@@ -397,7 +411,8 @@ footer h3{font-size:22px}
 <section class="band" id="em-breve"><div class="in">
   <h2>Em breve</h2>
   <p>O que vem a seguir no roteiro do sistema. Itens em desenvolvimento, ainda não disponíveis.</p>
-  <div class="road" id="road"><article><span class="st">No roteiro</span><h3>Estoque e compras</h3><p>Almoxarifado com estoque mínimo e alerta, ordem de compra ao fornecedor e conferência da nota com a ordem.</p></article>
+  <div class="road" id="road"><article><span class="st">No roteiro</span><h3>Compras</h3><p>Sugestão do que comprar pela demanda e pelo estoque mínimo, ordem de compra com aprovação por centro de custo e conferência da nota do fornecedor com a ordem.</p></article>
+<article><span class="st">No roteiro</span><h3>Estoque automático</h3><p>Entrada pelos itens da nota do fornecedor, com custo médio, e baixa dos insumos pelos apontamentos da produção e pela corrida do forno.</p></article>
 <article><span class="st">No roteiro</span><h3>Areia e resina</h3><p>Controle da areia e do consumo de resina e catalisador por moldagem.</p></article>
 <article><span class="st">No roteiro</span><h3>Custo real</h3><p>Custo por corrida, por kg e por peça, com carga, correções, retorno, machos e refugo.</p></article></div>
 </div></section>
@@ -459,7 +474,7 @@ footer h3{font-size:22px}
 <section class="band" id="perguntas"><div class="in">
   <h2>Perguntas frequentes</h2>
   <div id="faq"><details><summary>Para que tipo de fundição é o Cadinho?</summary><p>Para fundições de pequeno e médio porte, como as de ferro fundido cinzento e nodular com peças sob encomenda para a indústria e o agro, que hoje controlam pedidos, produção, qualidade e financeiro em planilhas.</p></details>
-<details><summary>Preciso contratar o sistema completo?</summary><p>Não. Dá para contratar todos os módulos ou só alguns: Comercial, Produção e Financeiro. Os cadastros de apoio, os usuários e a ajuda acompanham qualquer contratação, e outro módulo pode entrar depois, com os dados que já estão lá.</p></details>
+<details><summary>Preciso contratar o sistema completo?</summary><p>Não. Dá para contratar todos os módulos ou só alguns: Comercial, Produção, Estoque e Financeiro. Os cadastros de apoio, os usuários e a ajuda acompanham qualquer contratação, e outro módulo pode entrar depois, com os dados que já estão lá.</p></details>
 <details><summary>Minha empresa não é fundição. Posso usar o Financeiro?</summary><p>Sim. O Financeiro sozinho atende também outras empresas do setor metalúrgico, como usinagens. Os módulos de produção são feitos para fundição.</p></details>
 <details><summary>Como funciona o controle de qualidade da corrida?</summary><p>A leitura do espectrômetro é digitada na corrida e comparada na hora com a norma da liga. Fora da faixa, a correção no forno é registrada e uma nova leitura é feita. Só a leitura aprovada libera o forno, e a especificação de cada cliente é conferida automaticamente.</p></details>
 <details><summary>O sistema emite certificado de análises e laudo?</summary><p>Sim. Os ensaios de tração, dureza e metalografia são registrados na corrida, e o certificado de análises e o laudo metalográfico saem em PDF, com a referência da norma e da especificação do cliente. Se algum resultado estiver fora, o certificado não é emitido.</p></details>
